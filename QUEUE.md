@@ -2,10 +2,10 @@
 
 Commits held back until the next scheduled day. Up to 16 go out per day, oldest first.
 
-- Last updated: 2026-12-06 00:05
-- Next release day: 2026-12-06
+- Last updated: 2026-12-09 00:05
+- Next release day: 2026-12-09
 - Waiting: 6 commit(s)
-- Notes waiting: 143 (each becomes its own commit in the notes file)
+- Notes waiting: 133 (each becomes its own commit in the notes file)
 
 ## ComfyUI (branch main)
 
